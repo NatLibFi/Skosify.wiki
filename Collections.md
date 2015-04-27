@@ -11,7 +11,7 @@ In some vocabularies, groups/collections of concepts are modelled similarly to c
 
 Skosify checks for this structural problem and corrects it by removing the Collections from the skos:broader hierarchy, replacing the hierarchical relationships with skos:member properties.
 
-![http://skosify.googlecode.com/svn/images/collection-example.png](http://skosify.googlecode.com/svn/images/collection-example.png)
+[[images/collection-example.png]]
 
 Figure: Example of transforming Collections.
 
