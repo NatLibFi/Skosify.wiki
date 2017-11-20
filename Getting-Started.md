@@ -30,22 +30,18 @@ Skosify will adjust the structure of the vocabulary using the following processi
 
 # Installation
 
-Get a copy Skosify from the Google Code SVN repository:
+Skosify requires Python 2.6 or newer.
 
-`svn checkout http://skosify.googlecode.com/svn/trunk/ skosify-read-only`
-
-There is no special installation needed, but you will need Python (version 2.6 or newer, but not 3.x) and the rdflib Python library (version 2.4.x, 3.x or 4.x). Using rdflib 4.x is recommended particularly for large vocabularies. In versions up to 0.6, Skosify contained a custom rdflib Store implementation: a set-based in-memory RDF store (SetStore) that is often slightly faster and consumes much less memory than the original rdflib implementation. SetStore was incorporated into rdflib 4.0 and thereafter removed from Skosify, starting with version 0.7.
-
-Skosify has been developed on Ubuntu Linux 10.04 and 12.04, but should work on other platforms as well if you install the above dependencies.
+    pip install --upgrade skosify
 
 # Running
 
 Simple usage of Skosify:
 
-`./skosify.py myvoc.rdf -o myvoc-skos.rdf`
+`skosify myvoc.rdf -o myvoc-skos.rdf`
 
 This will read the file `myvoc.rdf` (assumed to be in RDF/XML format due to the extension) and write output into the file `myvoc-skos.rdf` as RDF/XML.
 
 For detailed help, see
 
-`./skosify.py --help`
+`skosify --help`
