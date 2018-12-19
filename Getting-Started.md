@@ -12,15 +12,15 @@ Skosify will adjust the structure of the vocabulary using the following processi
   1. Make sure the vocabulary has a defined skos:ConceptScheme.
     1. If not, see if it has an owl:Ontology instance and convert that to a skos:ConceptScheme.
     1. Otherwise create a skos:ConceptScheme. This will require that the `--namespace` parameter is given.
-  1. If enabled, perform RDFS subclass and subproperty inference. See [RDFSInference](RDFSInference.md) for details.
-  1. Transform classes/concepts, literals and relations according to the `[types]`, `[literals]` and `[relations]` mappings defined in a configuration file. See [OWLconversionToSKOS](OWLconversionToSKOS.md) for details.
-  1. Make sure that skos:Collections have the right structure, i.e. they are defined outside the concept hierarchy. See [Collections](Collections.md) for details.
-  1. Transform _aggregate concepts_ into a more SKOS-like representation. This is a peculiarity of some FinnONTO ontologies which you can safely ignore. See [AggregateConcepts](AggregateConcepts.md) for details.
-  1. Enrich the vocabulary by performing inferences specified in SKOS. Optionally add skos:narrower, skos:broaderTransitive and skos:narrowerTransitive relationships. See [SKOSInference](SKOSInference.md) for details.
-  1. Clean up unused and/or unnecessary class and property definitions and unreachable triples. See [Cleanups](Cleanups.md) for details.
+  1. If enabled, perform RDFS subclass and subproperty inference. See [[RDFS Inference]] for details.
+  1. Transform classes/concepts, literals and relations according to the `[types]`, `[literals]` and `[relations]` mappings defined in a configuration file. See [[OWL conversion to SKOS]] for details.
+  1. Make sure that skos:Collections have the right structure, i.e. they are defined outside the concept hierarchy. See [[Collections]] for details.
+  1. Transform _aggregate concepts_ into a more SKOS-like representation. This is a peculiarity of some FinnONTO ontologies which you can safely ignore. See [[Aggregate Concepts]] for details.
+  1. Enrich the vocabulary by performing inferences specified in SKOS. Optionally add skos:narrower, skos:broaderTransitive and skos:narrowerTransitive relationships. See [[SKOS Inference]] for details.
+  1. Clean up unused and/or unnecessary class and property definitions and unreachable triples. See [[Cleanups]] for details.
   1. Make sure all concepts have a skos:inScheme relation to a skos:ConceptScheme.
   1. Make sure the topmost concepts have been identified using skos:hasTopConcept and skos:topConceptOf relationships.
-  1. Perform some validations. See [Validation](Validation.md) for details.
+  1. Perform some validations. See [[Validation]] for details.
     1. Check for loops in the skos:broader hierarchy and break them.
     1. Check for overlap in disjoint semantic relations (skos:related and skos:broaderTransitive) and correct any inconsistencies.
     1. Remove extra whitespace from labels.
