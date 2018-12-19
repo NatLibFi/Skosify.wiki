@@ -1,12 +1,12 @@
 # Introduction
 
-You can use Skosify to transform any vocabulary-like RDF/RDFS/OWL ontology into SKOS format. You need to specify the way yor ontology structure maps to SKOS constructs using a configuration file. See the provided configuration file examples [owl2skos.cfg](http://code.google.com/p/skosify/source/browse/trunk/owl2skos.cfg) and [finnonto.cfg](http://code.google.com/p/skosify/source/browse/trunk/finnonto.cfg) in the Skosify distribution package.
+You can use Skosify to transform any vocabulary-like RDF/RDFS/OWL ontology into SKOS format. You need to specify the way yor ontology structure maps to SKOS constructs using a configuration file. See the provided configuration file example [dctype.cfg](../blob/master/examples/dctype.cfg) in the Skosify distribution package.
 
 The specification is performed by editing the configuration file sections `[types]`, `[literals]` and `[relations]`.
 
 Based on the three mappings, Skosify will change your ontology structure. This is a destructive operation: the old structure is replaced by the new (presumably more SKOS-like) structure.
 
-As an alternative, you can consider extending SKOS using RDFS subclass and subproperty definitions and use the [RDFSInference](RDFSInference.md) capabilities of Skosify. In that approach, the original structure is kept intact. It may be more appropriate to do so if your ontology already follows SKOS conventions, but extends SKOS using RDFS.
+As an alternative, you can consider extending SKOS using RDFS subclass and subproperty definitions and use the [[RDFS Inference]] capabilities of Skosify. In that approach, the original structure is kept intact. It may be more appropriate to do so if your ontology already follows SKOS conventions, but extends SKOS using RDFS.
 
 # `[types]`
 
